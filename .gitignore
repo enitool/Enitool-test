@@ -1,0 +1,43 @@
+# Environment
+**/.env
+**/.env.backup
+**/.phpunit.result.cache
+**/.DS_Store
+**/.idea/
+**/.vscode/
+
+# Dependencies
+**/vendor/
+**/node_modules/
+
+# Laravel
+**/public/hot
+**/public/storage
+**/storage/framework/cache/*
+**/storage/framework/sessions/*
+**/storage/framework/views/*
+**/storage/logs/*
+**/bootstrap/cache/*
+!**/bootstrap/cache/.gitignore
+
+# Logs
+**/npm-debug.log
+**/yarn-error.log
+**/*.map
+
+# Flutter
+**/.dart_tool/
+**/.packages
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/build/
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/android/.gradle/
+**/android/local.properties
+
+# Temporary files
+**/route-list.txt
+**/temp-data-folder/
